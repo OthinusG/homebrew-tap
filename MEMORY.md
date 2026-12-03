@@ -1,13 +1,17 @@
 # Project Memory
 
-Updated 2026-11-17.
+Updated 2026-12-03.
 
 - Public personal tap: https://github.com/OthinusG/homebrew-tap.
 - Install target: `brew install --cask OthinusG/tap/warpai`.
 - Uses upstream stable DMGs; Apple Silicon only, macOS 11 or newer.
 - Preserve application data on uninstall and leave quarantine enabled.
 - Cask versions and checksums require maintenance after stable releases.
-- Current cask: Warpai 1.9.0, after stable publication. A separate public DMG
+- Current cask: Warpai 2.0.2. The independent public ARM64 DMG download
+  matches the GitHub asset and release checksum. Metadata, style, strict
+  online cask audit, Homebrew fetch, and install dry-run passed. Companion
+  6.2.0 is the matching release for SSH/WSL.
+- Previous cask: Warpai 1.9.0, after stable publication. A separate public DMG
   download matches the release SHA-256 and GitHub digest. Metadata parsing,
   style (only the existing Homebrew/OSDependsOn exception), strict online audit,
   Homebrew fetch/checksum and install dry-run passed using an isolated temporary

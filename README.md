@@ -36,7 +36,7 @@ Source and releases: [OthinusG/warpai](https://github.com/OthinusG/warpai).
 
 **Ordinary native local terminals do not require Companion installation or updates.
 Companion is only needed for SSH remote hosts and local WSL environments.
-Use Companion 6.1.0 with Warpai 1.9.0 for supervision recovery and follow-up
+Use Companion 6.2.0 with Warpai 2.0.2 for supervision recovery and follow-up
 handling. Overwrite-install the matching remote package under the same SSH
 account, or update the dedicated WSL component through Warpai settings. SSH
 protocol major 1 and Agent Bus major 2 remain unchanged. This cask installs the
