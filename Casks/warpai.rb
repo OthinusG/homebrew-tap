@@ -1,6 +1,6 @@
 cask "warpai" do
-  version "2.0.2"
-  sha256 "32f142495eb12ee904fde3c0b6c715c992fbe738964ef2cd40af91c935654cc1"
+  version "2.1.3"
+  sha256 "4e31a6f335dacb0ab791064b36c851bf5fb7a264deab272df27695458d4654ba"
 
   url "https://github.com/OthinusG/warpai/releases/download/v#{version}/Warpai-#{version}-macos-arm64.dmg"
   name "Warpai"
